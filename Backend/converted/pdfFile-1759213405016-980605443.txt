@@ -1,0 +1,82 @@
+SUMMARY
+
+Sᴀᴜᴍʏᴀ Sʜᴀʀᴍᴀ
+
+Mathura, Uttar Pradesh
+
++91-8445171021  sharmasaumya2464@gmail.com  LinkedIn  GitHub  Portfolio
+
+Full-Stack MERN Developer experienced in building scalable, AI-powered, and user-centric web applications.
+Skilled in React, Node.js, Express.js, and MongoDB with a strong focus on API design, scalability, and real-time
+systems.  Recognized as a Top 50 teams at HackWave 2.0 National Hackathon.
+
+EXPERIENCE
+
+MERN Intern — MentorMind with Snapdeal                   Aug 2025 – Sep 2025
+
+Full-Stack Development                                      Remote
+
+– Developed a full-stack e-commerce platform with authentication, shopping cart, and secure Stripe payments.
+
+– Built an admin dashboard for product, category, and order management.
+
+– Delivered a production-ready application with a Software Requirement Document (SRD).
+
+PROJECTS
+
+AYAADA – AI-Powered Fashion Stylist — MongoDB, Node.js, Express.js, React, Gemini API     HackWave 2.0
+
+– Hackathon-winning AI-powered search engine for cross-brand fashion product discovery.
+
+– Built multimodal AI search (text, image, voice) using Gemini API; optimized datasets with MongoDB.
+
+– Designed scalable backend and modern UI with Radix UI and Tailwind CSS.
+
+– Award: Top 50 teams at HackWave 2.0 National Hackathon (2500+ teams).
+
+AI-Powered Real-Time Collaboration App — React.js, Node.js, Express.js, Socket.io, Redis, Gemini API     2025
+
+– Built real-time collaboration with Socket.io and in-browser execution using WebContainer.
+
+– Integrated Google Gemini AI assistant; optimized system performance with Redis caching.
+
+– Designed a responsive, cross-device interface with React hooks and Tailwind CSS.
+
+EDUCATION
+
+Hindustan College of Science and Technology, Mathura              2022 – 2026
+
+B.Tech - Computer Science and Engineering - 84.4%                    Farah, Mathura
+
+CBSE - Intermediate (Class XII)                                    2022
+
+Percentage: 92.4%
+
+CBSE - High School (Class X)                                      2020
+
+Percentage: 92.6%
+
+TECHNICAL SKILLS
+
+• Languages: JavaScript, Java
+
+• Front-End: React.js, React Router, Vite, Tailwind CSS
+
+• Back-End: Node.js, Express.js, REST APIs
+
+• Databases: MongoDB, Redis, MySQL
+
+• Other Tools: Socket.io, WebContainer, JWT, Cloudinary, Gemini API, ClipDrop API, Git, GitHub, Postman
+
+CERTIFICATIONS
+
+• Introduction to Front-End Development – Coursera (Nov 2023)
+
+• Full Stack Web Developer (Advanced) – RCPL (Nov 2024)
+
+• Full Stack Development with AI – AIMERZ (Aug 2025)
+
+AWARDS
+
+• Top 50 – HackWave 2.0 National Hackathon (Aug 2025) — Built AYAADA, an AI-powered fashion stylist app.
+

@@ -1,0 +1,13 @@
+
+    Assignment ID: 68e06464fa47504e70e8a528
+    Student Name: harsh
+
+    AI Detection:
+    Human Score: 0
+    AI Score: 1
+
+    Plagiarism Check:
+    Max Cosine Similarity: 1
+    Max Jaccard Similarity: 1
+    Verdict: Highly Plagiarized
+  

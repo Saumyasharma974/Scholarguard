@@ -1,0 +1,13 @@
+
+    Assignment ID: 68dfce30f943e2828e1e0846
+    Student Name: saumya sharma
+
+    AI Detection:
+    Human Score: 0
+    AI Score: 1
+
+    Plagiarism Check:
+    Max Cosine Similarity: 1
+    Max Jaccard Similarity: 1
+    Verdict: Highly Plagiarized
+  

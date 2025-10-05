@@ -1,0 +1,13 @@
+
+    Assignment ID: 68e0b435fe3caf1bf7e6e040
+    Student Name: sakshi
+
+    AI Detection:
+    Human Score: 0
+    AI Score: 1
+
+    Plagiarism Check:
+    Max Cosine Similarity: 1
+    Max Jaccard Similarity: 1
+    Verdict: Highly Plagiarized
+  

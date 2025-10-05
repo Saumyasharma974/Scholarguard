@@ -1,0 +1,13 @@
+
+    Assignment ID: 68dfcf88f943e2828e1e08dc
+    Student Name: bhola goyal
+
+    AI Detection:
+    Human Score: 0
+    AI Score: 1
+
+    Plagiarism Check:
+    Max Cosine Similarity: 0.1332511592720709
+    Max Jaccard Similarity: 0.07416563658838071
+    Verdict: Original
+  
